@@ -1,0 +1,24 @@
+{
+  "name": "fac_alp2_api_crud_produtos",
+  "version": "1.0.0",
+  "description": "Diciplina de Algoritmos 2, na FAETERJ Barra Mansa 2026.1.Repositório de estudo de funcionamento de API e CRUD.CRUD de produtos de supermercado criado em sala de aula.",
+  "homepage": "https://github.com/Gabriel8BF/fac_alp2_api_crud_produtos#readme",
+  "bugs": {
+    "url": "https://github.com/Gabriel8BF/fac_alp2_api_crud_produtos/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabriel8BF/fac_alp2_api_crud_produtos.git"
+  },
+  "license": "ISC",
+  "author": "Gabriel Barros Freitas",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+}
